@@ -16,7 +16,7 @@ aiosqlite==0.20.0
 httpx==0.28.1
 
 # PDF-Verarbeitung (falls benötigt)
-pypdf==6.13.3
+pypdf==6.15.0
 
 # Utilities
 python-dotenv==1.2.2
